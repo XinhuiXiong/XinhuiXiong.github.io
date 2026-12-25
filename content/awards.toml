@@ -1,0 +1,8 @@
+type = "card"
+title = "Awards"
+
+[[items]]
+title = "Loo-Keng Hua Scholarship (100,000 CNY)"
+subtitle = "Academy of Mathematics and Systems Science"
+date = "2026"
+content = "华罗庚奖学金"

@@ -1,0 +1,30 @@
+.atlas-frame {position:relative;overflow:hidden;background:color-mix(in srgb,var(--turquoise) 8%,var(--paper))}
+.atlas-pan {position:absolute;inset:0;touch-action:none;user-select:none;cursor:grab;overflow:hidden}
+.atlas-pan:active {cursor:grabbing}
+.map-tools {position:absolute;z-index:4;top:.75rem;left:.75rem;display:grid;background:var(--paper);
+  border:1px solid var(--rule);border-radius:.5rem;box-shadow:0 2px 8px #1232;overflow:hidden}
+.map-tools button {display:grid;place-items:center;width:2rem;height:2rem;padding:0;color:var(--ink)}
+.map-tools button+button {border-top:1px solid var(--thin)}
+.map-tools button:hover {color:var(--jade);background:color-mix(in srgb,var(--turquoise) 18%,transparent)}
+/* Tint only the tile layer, keeping the city markers and photos in full color. */
+.tdt-tiles {position:absolute;inset:0;pointer-events:none;
+  filter:grayscale(94%) contrast(.76) brightness(1.09)}
+.tdt-tiles img {position:absolute;max-width:none;max-height:none}
+.atlas-frame[data-basemap="none"]::after {content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(color-mix(in srgb,var(--sub) 22%,transparent) .7px,transparent .85px);
+  background-size:7px 7px}
+.atlas-frame small {position:absolute;z-index:4;padding:.18rem .36rem;border-radius:.25rem;background:var(--paper);bottom:.45rem;right:.7rem;font: .64rem var(--mono);color:var(--sub)}
+.map-pin {position:absolute;transform:translate(-50%,-50%);width:2.25rem;height:2.25rem;
+  display:grid;place-items:center;padding:0;z-index:1}
+.map-pin::before {content:"";width:.72rem;height:.72rem;border-radius:50%;background:var(--jade);
+  border:2px solid var(--paper);box-shadow:0 0 0 5px color-mix(in srgb,var(--turquoise) 45%,transparent)}
+.map-pin[data-crowded=true] {width:.8rem;height:.8rem}
+.map-pin[data-crowded=true]::before {width:.58rem;height:.58rem;box-shadow:0 0 0 2px color-mix(in srgb,var(--turquoise) 45%,transparent)}
+.map-pin span {position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-size:.8rem;font-weight:500;color:var(--ink);
+  background:var(--paper);padding:.1rem .42rem;border-radius:.28rem;box-shadow:0 1px 6px #102f3910}
+.map-pin:is(:hover,:focus-visible,[aria-pressed=true]) span {background:var(--ink);color:var(--paper)}
+.map-pin:is(:hover,:focus-visible,[aria-pressed=true])::before {background:var(--turquoise);transform:scale(1.28)}
+.map-tools button > svg {position:static;width:16px;height:16px;fill:none}
+@media (max-width:480px) {
+  .map-pin span {font-size:.72rem}
+}

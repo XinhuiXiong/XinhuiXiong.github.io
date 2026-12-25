@@ -1,0 +1,65 @@
+[site]
+title = "Xinhui Xiong"
+description = "Xinhui Xiong at AMSS, Chinese Academy of Sciences."
+favicon = "/favicon.svg?mark=x2-geo"
+
+[author]
+name = "Xinhui Xiong"
+name_zh = "熊鑫辉"
+title = "PhD Student"
+institution = "Academy of Mathematics and Systems Science (AMSS)"
+institution_url = "http://english.amss.cas.cn/"
+parent_institution = "Chinese Academy of Sciences (CAS)"
+parent_institution_url = "https://english.cas.cn/"
+avatar = ""
+
+[social]
+location = "LanBai Building - 501, No.55, ZhongGuanCun East Road, Beijing 100190, China"
+email = "xiongxinhui (a.t.) amss.ac.cn"
+location_url = "https://maps.app.goo.gl/o4hfhdAZq6ggaUEDA"
+github = "https://github.com/XinhuiXiong"
+google_scholar = "https://scholar.google.com/citations?user=_EWzfbwAAAAJ&hl=en"
+
+[features]
+profile_layout = "sidebar"
+enable_likes = false
+enable_one_page_mode = false
+
+[i18n]
+enabled = false
+locales = ["en"]
+default_locale = "en"
+mode = "fixed"
+fixed_locale = "en"
+persist = false
+switcher = false
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications/"
+
+[[navigation]]
+title = "Awards"
+type = "page"
+target = "awards"
+href = "/awards/"
+
+[[navigation]]
+title = "CV"
+type = "page"
+target = "cv"
+href = "/cv/"
+
+[[navigation]]
+title = "Photography"
+type = "page"
+target = "photography"
+href = "/photography/"

@@ -1,0 +1,23 @@
+type = "about"
+title = "About"
+
+[profile]
+research_interests = ["Riemannian optimization","Low-rank optimization"]
+
+[[sections]]
+id = "bio"
+type = "markdown"
+source = "bio.md"
+title = "Short Bio"
+
+[[sections]]
+id = "news"
+type = "list"
+source = "news.toml"
+title = "News"
+
+[[sections]]
+id = "presentations"
+type = "list"
+source = "talks.toml"
+title = "Presentations"

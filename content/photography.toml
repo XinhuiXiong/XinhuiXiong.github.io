@@ -1,0 +1,6 @@
+title = "Photography"
+# description = "Exploring the geometry of the world through my lens."
+
+# Optional overrides: "Province/City" or "City" = [latitude, longitude]
+[locations]
+# "Liaoning/Dalian" = [38.9140, 121.6147]
